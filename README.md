@@ -38,3 +38,5 @@ The project demonstrates my ability to apply analytical techniques and communica
 ## Professional Context
 
 Unlike my independent portfolio projects, this project originated from a professional internship, demonstrating my ability to apply data analytics beyond personal research and academic exercises.
+
+I assessed YouTube data to analyze the best performing YouTube ads and targeted demographics to determine when the best time of year would be to upload a video. This would ensure greater outreach for the company. They used my observations in their business model. 
